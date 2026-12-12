@@ -13,13 +13,13 @@ user_height = float(input(
 bmi = round(user_weight / (user_height ** 2), 1)
 
 # Рассчитываем норму воды в день
-water_needed = round(user_weight * 30)
+water_needed = round(user_weight * 30 / 1000, 3)
 
 # Выводим данные расчетов
 print(
     f"{user_name}, ваш расчет готов\n\n"
     f"возраст: {user_age}\n"
     f"ваш ИМТ (индекс массы тела) равен {bmi}\n"
-    f"ваша норма воды в день это {water_needed} мл",
+    f"ваша норма воды в день это {water_needed} л",
 )
 print("Расчет окончен. вперёд в здоровую жизнь вместе с fitlife!")
