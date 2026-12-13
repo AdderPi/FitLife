@@ -7,13 +7,9 @@
 
 ## Установка и запуск
 
-Клонируем проект себе:
-1. `git clone https://github.com/adderPi/FitLife`
+1. Клонируем проект себе: `git clone https://github.com/adderPi/FitLife`
+2. Устанавливаем зависимости для корректной работы проекта: `pip install -r requirements.txt`
+3. Запуск проекта: `python fit_life.py`
 
-Устанавливаем зависимости для корректной работы проекта:
-2. `pip install -r requirements.txt`
 
-запуск проекта:
-3. `python fit_life.py`
-
-Автор: Аделина Салимгареева [@AdderPi](https://github.com/AdderPi)
+Автор: Аделина С. [@AdderPi](https://github.com/AdderPi)
