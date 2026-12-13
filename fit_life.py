@@ -35,7 +35,10 @@ while True:
 bmi = round(user_weight / (user_height ** 2), 1)
 
 # Рассчитываем норму воды в день
-water_needed = round(user_weight * 30 / 1000, 3)
+WATER_ML_PER_KG = 30 # 30 мл воды на 1 кг веса в сутки
+ML_PER_LITER = 1000 # 1000 мл в 1 литре
+
+water_needed = round(user_weight * WATER_ML_PER_KG / ML_PER_LITER, 3)
 
 # Выводим данные расчетов
 print(
